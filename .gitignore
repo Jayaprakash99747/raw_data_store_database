@@ -1,0 +1,22 @@
+# Ignore old apps
+app/
+app_2/
+
+# Ignore uploaded runtime files
+uploads/
+
+# Ignore raw SQL data
+children_sql_data/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+wsl_1/
+venv/
+.env
+
+# OS files
+.DS_Store
